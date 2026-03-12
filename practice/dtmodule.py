@@ -1,0 +1,16 @@
+import datetime
+a=datetime.datetime.now()
+print(a)
+b=datetime.datetime(1999, 4, 30, 5, 12, 39)
+print(b)
+print(b.month)
+print(b.strftime("%a"))
+print(b.strftime("%A"))
+print(b.strftime("%G"))
+print(b.strftime("%x"))
+
+print(a.month)
+print(a.strftime("%a"))
+print(a.strftime("%A"))
+print(a.strftime("%G"))
+print(a.strftime("%x"))
